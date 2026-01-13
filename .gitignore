@@ -1,0 +1,32 @@
+# Sensitive Data - DO NOT COMMIT
+data/accounts.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
